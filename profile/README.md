@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="labs horizontal.png" alt="Paryx Labs" width="1000">
+  <img src="../labs horizontal.png" alt="Paryx Labs" width="1000">
 
   <h1>Paryx Labs</h3>
 
